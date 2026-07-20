@@ -1,4 +1,7 @@
 :root {
+  --p-button-gap: 5px;
+  --p-button-padding-x: 10px;
+  --p-button-padding-y: 10px;
   color-scheme: dark;
   --ink: #f7fbf7;
   --muted: #b7c1ba;
@@ -122,7 +125,7 @@ a {
 .nav-button {
   justify-self: end;
   border-color: rgba(255, 255, 255, 0.2) !important;
-  background: rgba(255, 255, 255, 0.08) !important;
+  /* background: rgba(255, 255, 255, 0.08) !important; */
   color: var(--ink) !important;
 }
 
@@ -469,6 +472,10 @@ a {
 .network-points {
   display: grid;
   gap: 14px;
+}
+
+.network-points p {
+  width: max-content;
 }
 
 .network-points article {

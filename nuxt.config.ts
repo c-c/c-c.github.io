@@ -1,6 +1,9 @@
 export default defineNuxtConfig({
   ssr: false,
   compatibilityDate: '2026-07-17',
+  experimental: {
+    viteEnvironmentApi: true
+  },
   devtools: { enabled: true },
   css: ['primeicons/primeicons.css', '~/assets/css/main.css'],
   modules: ['@primevue/nuxt-module'],

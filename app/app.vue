@@ -196,13 +196,15 @@ const scrollTo = (id: string) => {
 
       <Button
         class="nav-button"
+        as="a"
+        href="https://github.com/c-c/c-c-release"
+        target="_blank"
+        rel="noopener noreferrer"
         size="small"
         rounded
-        type="button"
-        @click="scrollTo('deploy')"
       >
         <i class="pi pi-github" aria-hidden="true" />
-        Pages Ready
+        Releases
       </Button>
     </header>
 
