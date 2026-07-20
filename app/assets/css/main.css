@@ -260,8 +260,7 @@ a {
 }
 
 .section-heading h2,
-.network-copy h2,
-.deploy-section h2 {
+.network-copy h2 {
   margin: 0;
   color: #ffffff;
   font-size: clamp(2.35rem, 5.5vw, 5.7rem);
@@ -271,8 +270,7 @@ a {
 }
 
 .section-heading p:not(.eyebrow),
-.network-copy p:not(.eyebrow),
-.deploy-section p {
+.network-copy p:not(.eyebrow) {
   margin: 0;
   color: var(--muted);
   font-size: clamp(1rem, 1.6vw, 1.18rem);
@@ -546,27 +544,37 @@ a {
   font-weight: 700;
 }
 
-.deploy-section {
+.copyright-section {
   display: grid;
   grid-template-columns: minmax(0, 760px) auto;
   gap: 28px;
-  align-items: end;
+  align-items: center;
   padding: clamp(58px, 8vw, 96px) clamp(20px, 6vw, 84px);
   background: #f4fbf5;
   color: #101713;
 }
 
-.deploy-section h2,
-.deploy-section .eyebrow {
+.copyright-brand {
+  margin: 0 0 10px;
   color: #101713;
+  font-size: clamp(2.6rem, 5vw, 4.8rem);
+  font-weight: 850;
+  line-height: 0.9;
 }
 
-.deploy-section p {
-  margin-top: 18px;
+.copyright-copy,
+.copyright-meta {
+  margin: 0;
   color: #405148;
+  font-size: clamp(0.96rem, 1.5vw, 1.1rem);
+  line-height: 1.6;
 }
 
-.deploy-section .primary-button {
+.copyright-meta {
+  margin-top: 4px;
+}
+
+.copyright-section .primary-button {
   justify-self: end;
 }
 
@@ -581,7 +589,7 @@ a {
 
   .section-heading,
   .network-section,
-  .deploy-section {
+  .copyright-section {
     grid-template-columns: 1fr;
   }
 
@@ -589,7 +597,7 @@ a {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .deploy-section .primary-button {
+  .copyright-section .primary-button {
     justify-self: start;
   }
 }
@@ -650,7 +658,7 @@ a {
   }
 
   .network-section,
-  .deploy-section {
+  .copyright-section {
     padding: 64px 18px;
   }
 

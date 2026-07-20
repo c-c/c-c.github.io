@@ -172,6 +172,8 @@ const carouselOptions = [
   }
 ];
 
+const currentYear = new Date().getFullYear();
+
 const scrollTo = (id: string) => {
   document.getElementById(id)?.scrollIntoView({
     behavior: 'smooth',
@@ -214,11 +216,13 @@ const scrollTo = (id: string) => {
         <div class="hero-scrim" aria-hidden="true" />
 
         <div class="hero-content">
+          <!--
           <Tag
             class="hero-tag"
             value="Open Workspace for Local AI"
             rounded
           />
+          -->
           <h1 id="hero-title">c-c</h1>
           <p class="hero-line">Local AI, Without Limits.</p>
           <p class="hero-copy">
@@ -362,22 +366,19 @@ const scrollTo = (id: string) => {
         </div>
       </section>
 
-      <section id="deploy" class="deploy-section" aria-labelledby="deploy-title">
+      <footer class="copyright-section" aria-label="Copyright">
         <div>
-          <p class="eyebrow">GitHub Pages</p>
-          <h2 id="deploy-title">Source on master. Published from pages.</h2>
-          <p>
-            The repository is configured for Nuxt static generation and a
-            GitHub Action that publishes the generated site to the
-            <strong>pages</strong> branch with <strong>c-c.run</strong> as its
-            custom domain.
+          <p class="copyright-brand">c-c</p>
+          <p class="copyright-copy">
+            &copy; {{ currentYear }} c-c. All rights reserved.
           </p>
+          <p class="copyright-meta">Local AI, Without Limits.</p>
         </div>
         <Button class="primary-button" type="button" @click="scrollTo('top')">
           <i class="pi pi-arrow-right" aria-hidden="true" />
           Back to top
         </Button>
-      </section>
+      </footer>
     </main>
   </div>
 </template>
