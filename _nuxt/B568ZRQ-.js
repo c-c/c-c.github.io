@@ -1,0 +1,1 @@
+import t from"./Cn6Mvq0F.js";import"./BPyKHluw.js";import"./CLs7nh7g.js";import"./CYyhdKFX.js";import"./C14kqK_8.js";import"./BS4x0lmU.js";import"./OMXITfD9.js";var s={name:"Sidebar",extends:t,mounted:function(){console.warn("Deprecated since v4. Use Drawer component instead.")}};export{s as default};
