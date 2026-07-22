@@ -488,13 +488,9 @@ a {
   gap: 14px;
 }
 
-.network-points p {
-  width: max-content;
-}
-
 .network-points article {
   display: grid;
-  grid-template-columns: 38px 1fr;
+  grid-template-columns: 38px minmax(0, 1fr);
   gap: 14px;
   padding: 22px;
   border: 1px solid rgba(255, 255, 255, 0.14);
@@ -509,14 +505,19 @@ a {
 
 .network-points h3 {
   margin: 0 0 8px;
+  min-width: 0;
   color: #ffffff;
   font-size: 1.08rem;
 }
 
 .network-points p {
+  grid-column: 2;
+  min-width: 0;
+  max-width: 100%;
   margin: 0;
   color: var(--muted);
   line-height: 1.55;
+  overflow-wrap: anywhere;
 }
 
 .why-section {
