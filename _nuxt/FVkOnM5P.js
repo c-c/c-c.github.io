@@ -1,0 +1,1 @@
+import e from"./BfixjEpw.js";import"./BnaVKrsF.js";import"./CLs7nh7g.js";import"./EpCqt3Ho.js";import"./CJtX4aj7.js";import"./CZ0Q3Y3E.js";import"./B7UiB47P.js";var s={name:"OverlayPanel",extends:e,mounted:function(){console.warn("Deprecated since v4. Use Popover component instead.")}};export{s as default};

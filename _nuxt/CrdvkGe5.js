@@ -1,1 +1,0 @@
-import t from"./DBNMyffI.js";import"./XbQWMtT4.js";import"./BPyKHluw.js";var r={name:"InputSwitch",extends:t,mounted:function(){console.warn("Deprecated since v4. Use ToggleSwitch component instead.")}};export{r as default};

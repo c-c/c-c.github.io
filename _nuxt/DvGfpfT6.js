@@ -1,1 +1,0 @@
-import t from"./cmTBoZ_f.js";import"./BPyKHluw.js";import"./CLs7nh7g.js";import"./QfA5RQ4_.js";import"./CYyhdKFX.js";import"./BgcqbZU6.js";import"./CzEb_A7r.js";import"./XbQWMtT4.js";import"./Dc4-daKZ.js";import"./BS4x0lmU.js";var u={name:"Calendar",extends:t,mounted:function(){console.warn("Deprecated since v4. Use DatePicker component instead.")}};export{u as default};
