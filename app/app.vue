@@ -1,4 +1,8 @@
 <script setup lang="ts">
+const releaseRepository = 'c-c/c-c-release';
+const releaseRepositoryUrl = `https://github.com/${releaseRepository}`;
+const starCount = ref<number | null>(null);
+
 const coreFeatures = [
   {
     eyebrow: 'Runtime',
@@ -174,6 +178,39 @@ const carouselOptions = [
 
 const currentYear = new Date().getFullYear();
 
+const formattedStarCount = computed(() => {
+  if (starCount.value === null) {
+    return '';
+  }
+
+  return new Intl.NumberFormat('en', {
+    notation: starCount.value >= 1000 ? 'compact' : 'standard',
+    maximumFractionDigits: 1
+  }).format(starCount.value);
+});
+
+onMounted(async () => {
+  try {
+    const response = await fetch(`https://api.github.com/repos/${releaseRepository}`, {
+      headers: {
+        Accept: 'application/vnd.github+json'
+      }
+    });
+
+    if (!response.ok) {
+      return;
+    }
+
+    const repository = (await response.json()) as { stargazers_count?: number };
+
+    if (typeof repository.stargazers_count === 'number') {
+      starCount.value = repository.stargazers_count;
+    }
+  } catch {
+    starCount.value = null;
+  }
+});
+
 const scrollTo = (id: string) => {
   document.getElementById(id)?.scrollIntoView({
     behavior: 'smooth',
@@ -199,7 +236,7 @@ const scrollTo = (id: string) => {
       <Button
         class="nav-button"
         as="a"
-        href="https://github.com/c-c/c-c-release"
+        :href="releaseRepositoryUrl"
         target="_blank"
         rel="noopener noreferrer"
         size="small"
@@ -207,6 +244,14 @@ const scrollTo = (id: string) => {
       >
         <i class="pi pi-github" aria-hidden="true" />
         Releases
+        <span
+          v-if="formattedStarCount"
+          class="star-count"
+          :aria-label="`${formattedStarCount} GitHub stars`"
+        >
+          <i class="pi pi-star-fill" aria-hidden="true" />
+          <span>{{ formattedStarCount }}</span>
+        </span>
       </Button>
     </header>
 

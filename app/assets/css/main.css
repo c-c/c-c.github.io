@@ -129,6 +129,22 @@ a {
   color: var(--ink) !important;
 }
 
+.star-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding-left: 8px;
+  border-left: 1px solid rgba(255, 255, 255, 0.22);
+  color: var(--green);
+  font-size: 0.88em;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.star-count .pi {
+  font-size: 0.82em;
+}
+
 .primary-button {
   border: 0 !important;
   background: var(--green) !important;
